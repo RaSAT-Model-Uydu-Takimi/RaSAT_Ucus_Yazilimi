@@ -1,0 +1,223 @@
+{
+  "PortAdi": "COM5",
+  "BaudRate": 921600,
+  "TimeStepMs": 2,
+  "GosterimReferansSistemi": 6,
+  "GosterimDonusSirasi": 5,
+  "CevreAyarlari": {
+    "Yercekimi": 9.80084,
+    "HavaYogunlugu": 1.1,
+    "SurtunmeCd": 1.5,
+    "ZeminRakimi": 980,
+    "BaslangicYuksekligi": 1000,
+    "MagX": 24,
+    "MagY": 2,
+    "MagZ": 40
+  },
+  "MotorAyarlari": {
+    "MotorKV": 1800,
+    "MotorYukVerimi": 0.788,
+    "ItkiKatsayisi": 1.5E-08,
+    "YawTorkKatsayisi": 1.2E-09,
+    "MotorTepkiSuresi": 0.06,
+    "RotasyonelSonumlemeKatsayisi": 0.01,
+    "DoluVoltaj": 16.8,
+    "BosVoltaj": 13,
+    "Kapasite": 4000,
+    "IcDirenc": 0.02,
+    "ElektronikBosAkim": 0.5
+  },
+  "GeometriAyarlari": {
+    "MotorKolUzunlugu": 0.15036,
+    "MotorZKaymasi": 0.1288,
+    "TabanYaricapi": 0.07,
+    "TabanZKaymasi": -0.1262
+  },
+  "TasiyiciFaz": {
+    "Kutle_kg": 1.8,
+    "Ixx": 0.0228,
+    "Iyy": 0.0228,
+    "Izz": 0.009,
+    "Ixy": 0,
+    "Ixz": 0,
+    "Iyz": 0,
+    "AlanX": 0.07,
+    "AlanY": 0.07,
+    "AlanZ": 0.0314,
+    "AktifParasutAlani": 0.1256,
+    "AeroMerkezZ": 0.0238,
+    "ParasutBaglantiZ": 0.1853
+  },
+  "GorevYukuKapaliFaz": {
+    "Kutle_kg": 1.25,
+    "Ixx": 0.0073,
+    "Iyy": 0.0073,
+    "Izz": 0.0062,
+    "Ixy": 0,
+    "Ixz": 0,
+    "Iyz": 0,
+    "AlanX": 0.04,
+    "AlanY": 0.04,
+    "AlanZ": 0.0314,
+    "AktifParasutAlani": 0,
+    "AeroMerkezZ": 0.0238,
+    "ParasutBaglantiZ": 0.1853
+  },
+  "GorevYukuAcikFaz": {
+    "Kutle_kg": 1.25,
+    "Ixx": 0.0073,
+    "Iyy": 0.0073,
+    "Izz": 0.0062,
+    "Ixy": 0,
+    "Ixz": 0,
+    "Iyz": 0,
+    "AlanX": 0.04,
+    "AlanY": 0.04,
+    "AlanZ": 0.0314,
+    "AktifParasutAlani": 0,
+    "AeroMerkezZ": 0.0238,
+    "ParasutBaglantiZ": 0.1853
+  },
+  "ApamAcikFaz": {
+    "Kutle_kg": 1.25,
+    "Ixx": 0.0073,
+    "Iyy": 0.0073,
+    "Izz": 0.0062,
+    "Ixy": 0,
+    "Ixz": 0,
+    "Iyz": 0,
+    "AlanX": 0.04,
+    "AlanY": 0.04,
+    "AlanZ": 0.0314,
+    "AktifParasutAlani": 0.5026,
+    "AeroMerkezZ": 0.0238,
+    "ParasutBaglantiZ": 0.1853
+  },
+  "IMUAyarlari": {
+    "AccX": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.25,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "AccY": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.25,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "AccZ": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.25,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "GyroX": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0.01,
+      "TermalGurultuStdDev": 0.001,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "GyroY": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0.01,
+      "TermalGurultuStdDev": 0.001,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "GyroZ": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0.01,
+      "TermalGurultuStdDev": 0.001,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "MagX": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.05,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "MagY": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.05,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "MagZ": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.05,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    }
+  },
+  "GPSAyarlari": {
+    "Enlem": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.01,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "Boylam": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.01,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "Irtifa": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.01,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "YatayHiz": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.01,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    }
+  },
+  "BaroAyarlari": {
+    "Basinc": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 2,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "Sicaklik": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    }
+  },
+  "GucAyarlari": {
+    "Voltaj": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.05,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    },
+    "Akim": {
+      "BagilHataCarpani": 1,
+      "MutlakHata": 0,
+      "TermalGurultuStdDev": 0.1,
+      "DarbeIhtimaliPct": 0,
+      "DarbeSiddeti": 0
+    }
+  }
+}

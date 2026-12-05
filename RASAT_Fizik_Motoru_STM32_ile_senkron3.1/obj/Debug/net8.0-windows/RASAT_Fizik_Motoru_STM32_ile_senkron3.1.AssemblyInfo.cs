@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RASAT_Fizik_Motoru_STM32_ile_senkron3.1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e4f1eebacd5c7fbbdf53029d7bdf45c6a36edc3")]
 [assembly: System.Reflection.AssemblyProductAttribute("RASAT_Fizik_Motoru_STM32_ile_senkron3.1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RASAT_Fizik_Motoru_STM32_ile_senkron3.1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
